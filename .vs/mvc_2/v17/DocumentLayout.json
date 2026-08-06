@@ -1,0 +1,405 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\mvc-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\models\\viewmodels\\productsviewmodels\\productaddviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\models\\viewmodels\\productsviewmodels\\productaddviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\models\\viewmodels\\productsviewmodels\\producteditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\models\\viewmodels\\productsviewmodels\\producteditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\models\\viewmodels\\productsviewmodels\\productdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\models\\viewmodels\\productsviewmodels\\productdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\migrations\\20250729111733_addquantityytoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\migrations\\20250729111733_addquantityytoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\migrations\\20250729111431_addquantitytoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\migrations\\20250729111431_addquantitytoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|d:\\c#\\mvc-2\\mvc-2\\migrations\\20250729110147_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC9924E-F40D-432E-B458-DB614B820CAD}|mvc-2\\mvc-2.csproj|solutionrelative:mvc-2\\migrations\\20250729110147_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "mvc-2\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "mvc-2\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T11:19:29.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "mvc-2\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "mvc-2\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T11:19:30.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "mvc-2\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "mvc-2\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T10:48:02.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "mvc-2\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "mvc-2\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T09:18:28.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "mvc-2\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "mvc-2\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T10:10:40.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Program.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Program.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Program.cs",
+              "RelativeToolTip": "mvc-2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:26:37.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Models\\Product.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Models\\Product.cs",
+              "RelativeToolTip": "mvc-2\\Models\\Product.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:15:21.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "mvc-2\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:41:44.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\appsettings.json",
+              "RelativeDocumentMoniker": "mvc-2\\appsettings.json",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\appsettings.json",
+              "RelativeToolTip": "mvc-2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-29T10:31:49.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "mvc-2\\appsettings.Development.json",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\appsettings.Development.json",
+              "RelativeToolTip": "mvc-2\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-29T10:31:57.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "mvc-2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:06:46.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "mvc-2\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:25:09.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "mvc-2\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "mvc-2\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAEAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T12:48:06.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "mvc-2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:35:39.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Models\\Category.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Models\\Category.cs",
+              "RelativeToolTip": "mvc-2\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:44:11.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductAddViewModel.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductAddViewModel.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductAddViewModel.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductAddViewModel.cs",
+              "RelativeToolTip": "mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductAddViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:28:31.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "mvc-2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "mvc-2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:40:48.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "mvc-2\\Views\\Products\\Details.cshtml",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "mvc-2\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T12:12:09.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Models\\Supplier.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Models\\Supplier.cs",
+              "RelativeToolTip": "mvc-2\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:16:40.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductEditViewModel.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductEditViewModel.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductEditViewModel.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductEditViewModel.cs",
+              "RelativeToolTip": "mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductEditViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwCAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:51:44.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductDetailsViewModel.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductDetailsViewModel.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductDetailsViewModel.cs",
+              "RelativeToolTip": "mvc-2\\Models\\ViewModels\\ProductsViewModels\\ProductDetailsViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:46:02.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20250729111733_AddQuantityyToProduct.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Migrations\\20250729111733_AddQuantityyToProduct.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Migrations\\20250729111733_AddQuantityyToProduct.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Migrations\\20250729111733_AddQuantityyToProduct.cs",
+              "RelativeToolTip": "mvc-2\\Migrations\\20250729111733_AddQuantityyToProduct.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAYwBEAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T11:17:33.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250729111431_AddQuantityToProduct.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Migrations\\20250729111431_AddQuantityToProduct.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Migrations\\20250729111431_AddQuantityToProduct.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Migrations\\20250729111431_AddQuantityToProduct.cs",
+              "RelativeToolTip": "mvc-2\\Migrations\\20250729111431_AddQuantityToProduct.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T11:14:32.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20250729110147_InitialMigration.cs",
+              "DocumentMoniker": "D:\\c#\\mvc-2\\mvc-2\\Migrations\\20250729110147_InitialMigration.cs",
+              "RelativeDocumentMoniker": "mvc-2\\Migrations\\20250729110147_InitialMigration.cs",
+              "ToolTip": "D:\\c#\\mvc-2\\mvc-2\\Migrations\\20250729110147_InitialMigration.cs",
+              "RelativeToolTip": "mvc-2\\Migrations\\20250729110147_InitialMigration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T11:01:47.512Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

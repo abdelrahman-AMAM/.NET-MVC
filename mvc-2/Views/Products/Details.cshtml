@@ -1,0 +1,36 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model mvc_2.Models.ViewModels.ProductsViewModels.ProductDetailsViewModel
+
+@{
+    ViewData["Title"] = Model.PageTitle;
+}
+
+@if (string.IsNullOrWhiteSpace(Model.PageTitle))
+{
+    <h1>Book Details</h1>
+}
+else
+{
+    <h1>@Model.PageTitle</h1>
+}
+<div class="container mt-4">
+    <h2>@ViewData["Title"]</h2>
+
+    <div class="card mt-3">
+        <div class="card-body">
+            <p><strong>Name:</strong> @Model.Name</p>
+            <p><strong>Price:</strong> @Model.Price.ToString("C")</p>
+            <p><strong>Quantity:</strong> @Model.Quantity</p>
+            <p><strong>Category:</strong> @Model.Category</p>
+            <p><strong>Available:</strong> @(Model.IsAvailable ? "Yes" : "No")</p>
+            <p><strong>Supplier:</strong> @Model.SupplierName</p>
+        </div>
+    </div>
+
+    <a class="btn btn-secondary mt-3" href="@Url.Action("Index", "Products")">Back to Products</a>
+</div>
+<a href="c:\c#\mvc-2\mvc-2\views\products\details.cshtml">c:\c#\mvc-2\mvc-2\views\products\details.cshtml</a>
